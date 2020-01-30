@@ -1,4 +1,4 @@
-Welcome to the SDG-model wiki!
+# Welcome to the SDG-model wiki!
 
 This wiki will be the source of collaboration between Member States and the European Commission representatives and experts. In this wiki you will be able to find:
 * All relevant documentation regarding the SDG model (the model itself, the business case, a concrete example, the technical specification, the SDGR analysis, the classification analysis, etc.). (Link)
@@ -6,6 +6,7 @@ This wiki will be the source of collaboration between Member States and the Euro
 * The context of this action, to be found on this wiki page.
 * Contact details of the team, to reach us directly, also to be found on this wiki page.
 
+# SDG model proposal
 The first proposal for an SDG model was proposed by the ISA² Catalogues of Services team.
 **ISA²** develops IT solutions for public administrations, businesses and citizens. ([Link](https://ec.europa.eu/isa2/home_en))
 The **Catalogue of Services** action ([Link](https://joinup.ec.europa.eu/solution/core-public-service-vocabulary-application-profile/about)):
@@ -14,6 +15,7 @@ The **Catalogue of Services** action ([Link](https://joinup.ec.europa.eu/solutio
 * Develops tools to map, describe and harvest public service descriptions; 
 * Builds a community of both business and technical experts to create concrete, mature and supported solutions for the Member States.
 
+# Why creating a SDG model?
 The SDG model is based on CPSV-AP, but adapted to comply to the Single Digital Gateway Regulation ([SDGR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R1724&from=IT)). We have translated the SDGR requirements into a data model to fulfill multiple goals:
 * A cost-efficient way of sharing public service (meta)data with the Repository of Links;
 * Compliance with the SDGR;
@@ -21,7 +23,6 @@ The SDG model is based on CPSV-AP, but adapted to comply to the Single Digital G
 * Structuring your information in a way that could be reused for future applications (e.g. chatbot, profiling);
 * Providing a flexible data model that could be easily adapted and/or extended to your own needs.
 
-
-**Contact details**
+# Contact details
 barthelemy.florian@pwc.com
 kareljan.raes@pwc.com
