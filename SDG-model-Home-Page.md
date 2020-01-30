@@ -16,7 +16,7 @@ The **Catalogue of Services** action ([Link](https://joinup.ec.europa.eu/solutio
 * Develops tools to map, describe and harvest public service descriptions; 
 * Builds a community of both business and technical experts to create concrete, mature and supported solutions for the Member States.
 
-# Why creating a SDG model?
+# Why creating an SDG model?
 The SDG model is based on CPSV-AP, but adapted to comply to the Single Digital Gateway Regulation ([SDGR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R1724&from=IT)). We have translated the SDGR requirements into a data model to fulfill multiple goals:
 * A cost-efficient way of sharing public service (meta)data with the Repository of Links;
 * Compliance with the SDGR;
