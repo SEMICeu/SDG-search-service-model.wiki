@@ -1,7 +1,7 @@
 # Welcome to the SDG-model wiki!
 
 This wiki will be the source of collaboration between Member States and the European Commission representatives and experts. In this wiki you will be able to find:
-* All relevant **documentation **regarding the SDG model (the model itself, the business case, a concrete example, the technical specification, the SDGR analysis, the classification analysis, etc.). (Link)
+* All relevant **documentation** regarding the SDG model (the model itself, the business case, a concrete example, the technical specification, the SDGR analysis, the classification analysis, etc.). (Link)
 * The **issues** page, where the model can be discussed by adding issues or replying to existing ones. This could be 'technical issues' but also 'business issues', looking into the added value of this activity. 
 * The **context **of this action, to be found on this wiki page.
 * **Contact details** of the team, to reach us directly, also to be found on this wiki page.
