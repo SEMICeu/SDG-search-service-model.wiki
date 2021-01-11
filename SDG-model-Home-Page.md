@@ -21,9 +21,9 @@ The SDG model is based on CPSV-AP, but adapted to comply to the Single Digital G
 * A cost-efficient way of sharing public service (meta)data with the Repository of Links;
 * Compliance with the SDGR;
 * Providing the Member States with this information so that not all Member States need to do this;
-* Structuring your information in a way that could be reused for future applications (e.g. chatbot, profiling);
-* Providing a flexible data model that could be easily adapted and/or extended to your own needs.
+* Structuring public service information in a way that could be reused for future applications (e.g. chatbot, profiling);
+* Providing a flexible data model that could be easily adapted and/or extended to evolving needs.
 
 # Contact details
 barthelemy.florian@pwc.com
-kareljan.raes@pwc.com
+dimitri.schepers@pwc.com
