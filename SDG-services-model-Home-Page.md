@@ -19,7 +19,7 @@ The **Catalogue of Services** action ([Link](https://joinup.ec.europa.eu/solutio
 * Develops tools to map, describe and harvest public service descriptions; 
 * Builds a community of both business and technical experts to create concrete, mature and supported solutions for the Member States.
 
-# Why creating an SDG model?
+# Why creating an SDG services model?
 The SDG services model is created to capture all important information requirements from the Single Digital Gateway Regulation ([SDGR](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R1724&from=IT)), in order to fulfill multiple goals:
 * Improving the findability, reusability and quality of the information provided on the Your Europe portal;
 * A cost-efficient way of sharing public service (meta)data with the Repository of Links;
