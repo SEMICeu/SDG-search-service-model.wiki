@@ -6,7 +6,7 @@ This wiki will be the source of collaboration between Member States and the Euro
 * The **context** of this action, to be found on this wiki page.
 * **Contact details** of the team, to reach us directly, also to be found on this wiki page.
 
-# SDG services model approach
+# SDG Search Service model approach
 
 An initial proposition for an SDG search service model was proposed in 2019-2020 by the ISA² Catalogues of Services team. 
 Currently in 2021, we are focusing on specific use cases of improving the findability, reusability and quality of information provided on the Your Europe portal. By working in a pragmatic way and starting from a limited set of the most important concepts to be modelled, focusing on article 9,10 and 11 of the Regulation. The result will be a data model with a few concepts with the goal of later being implemented by the Member States for the Your Europe portal. The analysis from 2019-2020 can be used as a reference. 
